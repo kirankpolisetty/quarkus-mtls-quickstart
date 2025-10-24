@@ -2,7 +2,6 @@ kind: Deployment
 apiVersion: apps/v1
 metadata:
   name: server
-  namespace: mtls
 spec:
   replicas: 1
   selector:
@@ -22,7 +21,7 @@ spec:
             secretName: truststore
       containers:
         - name: server
-          image: 'image-registry.openshift-image-registry.svc:5000/mtls/server:latest'
+          image: 'image-registry.openshift-image-registry.svc:5000/kiranpoli-dev/server-mtls'
           ports:
             - containerPort: 8443
               protocol: TCP

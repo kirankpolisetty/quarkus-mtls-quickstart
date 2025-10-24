@@ -10,5 +10,5 @@ spec:
     name: client
     weight: 100
   port:
-    targetPort: 8080
+    targetPort: 8443
   wildcardPolicy: None

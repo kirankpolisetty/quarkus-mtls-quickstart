@@ -2,7 +2,8 @@ package org.acme.client.mtls;
 
 import io.quarkus.test.junit.QuarkusTest;
 
-import org.junit.Ignore;
+
+import org.junit.jupiter.api.Disabled;
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
 
@@ -47,8 +48,8 @@ public class GreetingResourceIntegrationTest {
         wireMockServer.stop();
     }
 
-    @Ignore("not ready yet") // TODO: handshake failure
-    public void testHelloEndpoint() {    
+    @Disabled("not ready yet") // TODO: handshake failure
+    public void testHelloEndpoint() {
         given()
           .when().get("/hello")
           .then()
